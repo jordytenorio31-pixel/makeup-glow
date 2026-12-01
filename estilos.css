@@ -1,0 +1,292 @@
+/* =========================================================================
+   ESTILOS DE MAKEUP GLOW - TIENDA DE MAQUILLAJE Y BELLEZA
+   ========================================================================= */
+
+:root {
+    --rosa-suave: #fff5f8;
+    --rosa-claro: #ffe4ec;
+    --fucsia: #d63384;
+    --fucsia-oscuro: #a61e62;
+    --texto-oscuro: #2b2126;
+    --texto-gris: #6c5b63;
+    --blanco: #ffffff;
+    --sombra: 0 8px 24px rgba(214, 51, 132, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--texto-oscuro);
+    background-color: var(--rosa-suave);
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(135deg, #ff85b3, #d63384);
+    color: var(--blanco);
+    text-align: center;
+    padding: 28px 20px;
+    position: relative;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+header .logo {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 6px 0 0;
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+.menu-toggle {
+    display: none;
+    position: absolute;
+    right: 18px;
+    top: 24px;
+    background: rgba(255, 255, 255, 0.2);
+    color: var(--blanco);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 1.2rem;
+}
+
+/* NAVEGACIÓN */
+nav {
+    background-color: var(--blanco);
+    border-bottom: 1px solid var(--rosa-claro);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto-oscuro);
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--fucsia);
+}
+
+/* SECCIÓN BIENVENIDA */
+.bienvenida {
+    background: linear-gradient(180deg, var(--rosa-claro) 0%, var(--rosa-suave) 100%);
+    padding: 64px 20px;
+    text-align: center;
+}
+
+.bienvenida-contenido {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.bienvenida h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--fucsia-oscuro);
+    margin-bottom: 14px;
+}
+
+.bienvenida p {
+    font-size: 1.1rem;
+    color: var(--texto-gris);
+    margin-bottom: 24px;
+}
+
+/* BOTONES PRINCIPALES */
+.btn-productos {
+    display: inline-block;
+    background-color: var(--fucsia);
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 11px 24px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-productos:hover {
+    background-color: var(--fucsia-oscuro);
+    color: var(--blanco);
+    transform: translateY(-2px);
+}
+
+/* SECCIONES GENERALES */
+.seccion {
+    padding: 56px 20px;
+    text-align: center;
+}
+
+.seccion h2 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--fucsia-oscuro);
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    color: var(--texto-gris);
+    margin-bottom: 28px;
+}
+
+/* CATEGORÍAS */
+.contenedor-categorias {
+    max-width: 1100px;
+    margin: 28px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.categoria {
+    background: var(--blanco);
+    padding: 24px 18px;
+    border-radius: 16px;
+    box-shadow: var(--sombra);
+    transition: transform 0.2s ease;
+}
+
+.categoria:hover {
+    transform: translateY(-4px);
+}
+
+.categoria span {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.categoria h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.categoria p {
+    color: var(--texto-gris);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* PRODUCTOS Y TARJETAS */
+#app-vue {
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.card.producto {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    background: var(--blanco);
+    transition: transform 0.2s ease;
+}
+
+.card.producto:hover {
+    transform: translateY(-4px);
+}
+
+.card.producto img {
+    height: 210px;
+    object-fit: cover;
+    background-color: var(--rosa-claro);
+}
+
+.card.producto .precio {
+    font-size: 1.2rem;
+    color: var(--fucsia);
+}
+
+.btn-primary.btn-comprar {
+    background-color: var(--fucsia);
+    border-color: var(--fucsia);
+}
+
+.btn-primary.btn-comprar:hover {
+    background-color: var(--fucsia-oscuro);
+    border-color: var(--fucsia-oscuro);
+}
+
+/* CARRITO */
+.carrito {
+    background-color: var(--blanco);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: var(--sombra);
+}
+
+.total-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.total-carrito h3 {
+    margin: 0;
+    font-weight: 700;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #2b2126;
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.92rem;
+}
+
+/* PANTALLA ANGOSTA / MÓVIL */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    nav ul.activo {
+        display: flex;
+    }
+
+    .bienvenida h1 {
+        font-size: 1.85rem;
+    }
+}
